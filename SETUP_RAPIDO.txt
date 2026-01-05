@@ -1,0 +1,37 @@
+══════════════════════════════════════════════════════
+  PASOS RÁPIDOS PARA INICIAR EL SERVIDOR
+══════════════════════════════════════════════════════
+
+1. ABRE UNA TERMINAL
+   └─ Terminal.app (macOS) o tu terminal favorita
+
+2. VE A LA CARPETA DEL PROYECTO
+   cd /Applications/XAMPP/xamppfiles/htdocs/NuevaInglaterra
+
+3. CREA EL ARCHIVO .env.local
+   Ejecuta este comando completo (copia y pega todo):
+   
+   cat > .env.local << 'EOF'
+   NEXT_PUBLIC_SUPABASE_URL=https://yyigglheqgqzdtfzcdai.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inl5aWdnbGhlcWdxemR0ZnpjZGFpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc1NjcxMzMsImV4cCI6MjA4MzE0MzEzM30.CvvS7my9u3QKxgDKAu5w_WGLaAfx_LYkHM6g0YdOUVo
+   EOF
+
+4. INSTALA LAS DEPENDENCIAS (tarda 1-2 minutos)
+   npm install
+
+5. INICIA EL SERVIDOR
+   npm run dev
+
+6. ABRE TU NAVEGADOR
+   http://localhost:3002
+
+══════════════════════════════════════════════════════
+  ⚠️ IMPORTANTE
+══════════════════════════════════════════════════════
+
+- DEJA LA TERMINAL ABIERTA mientras usas la app
+- Si cierras la terminal, el servidor se detiene
+- Ya ejecutaste el SQL en Supabase ✅ (eso está bien)
+
+══════════════════════════════════════════════════════
+
